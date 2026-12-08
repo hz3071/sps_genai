@@ -1,0 +1,4 @@
+__pycache__/
+.venv/
+checkpoints/nectar.json
+checkpoints/*/README.md
